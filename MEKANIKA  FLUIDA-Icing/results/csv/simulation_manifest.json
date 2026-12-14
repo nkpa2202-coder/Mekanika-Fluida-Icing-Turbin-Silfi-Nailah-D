@@ -1,0 +1,55 @@
+{
+  "model": "Hess-Smith 2D inviscid panel (konvensi tunggal, validasi otomatis) + Thwaites + virtual taps",
+  "n_surface_points": 480,
+  "n_panel": 958,
+  "rho": 1.225,
+  "mu": 1.81e-05,
+  "chord_m": 0.3,
+  "aoa_list": [
+    4.0,
+    9.0,
+    13.0
+  ],
+  "u_list": [
+    8.0,
+    10.0,
+    12.0
+  ],
+  "ice_mm_list": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "ice_position_xc": 0.05,
+  "ice_width_xc": 0.025,
+  "noise_mode": "cp",
+  "sensor_noise_cp": 0.005,
+  "sensor_noise_pa": 0.3,
+  "noise_sweep_cp": [
+    0.002,
+    0.005,
+    0.01,
+    0.02
+  ],
+  "sensors_total": 16,
+  "mc_trials": 2000,
+  "noise_calibration_samples": 20000,
+  "false_alarm_quantile": 0.99,
+  "detect_target_pd": 0.95,
+  "seed": 42,
+  "solver_validation_all_pass": true,
+  "note_Cp_independent_of_U": "Aliran potensial: Cp tidak bergantung U; U hanya masuk di Pa, Re, Thwaites.",
+  "limitations": [
+    "Inviscid 2D; tanpa viskositas, transisi, separasi nyata, roughness.",
+    "Bentuk es idealisasi Gaussian kecuali ICED_UPPER_CSV diberikan.",
+    "Thwaites laminar mulai dari LE; indikator saja.",
+    "Sensor dan noise sintetis; butuh validasi CFD/eksperimen."
+  ]
+}
